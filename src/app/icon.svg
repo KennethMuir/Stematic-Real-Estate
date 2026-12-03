@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64"
+     width="64"
+     height="64">
+  <rect width="64" height="64" rx="13" fill="#10172A"/>
+
+  <!-- Architectural frame -->
+  <path d="M17 48V16H47V48"
+        fill="none"
+        stroke="#C9A96E"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Refined S monogram -->
+  <path d="M42 23
+           C39 19 35 18 30 18
+           C23 18 20 22 20 27
+           C20 32 24 34 32 36
+           C40 38 44 40 44 45
+           C44 51 39 54 32 54
+           C26 54 22 52 19 48"
+        fill="none"
+        stroke="#F4E9D5"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Architectural accent -->
+  <path d="M32 10V15"
+        stroke="#C9A96E"
+        stroke-width="2"
+        stroke-linecap="round"/>
+  <circle cx="32" cy="8" r="2" fill="#C9A96E"/>
+</svg>
