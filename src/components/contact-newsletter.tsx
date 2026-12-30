@@ -10,10 +10,10 @@ export function ContactNewsletter() {
 
     const subject = encodeURIComponent("Newsletter Subscription");
     const body = encodeURIComponent(
-      `Please add ${email} to the Sibyl Real Estate newsletter mailing list.`,
+      `Please add ${email} to the STEMATIC Real Estate newsletter mailing list.`,
     );
 
-    window.location.href = `mailto:hello@sibylrealestate.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:hello@stematicrealestate.com?subject=${subject}&body=${body}`;
   }
 
   return (

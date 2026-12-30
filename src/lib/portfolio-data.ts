@@ -42,7 +42,7 @@ export const portfolioPages: Record<string, PortfolioPageData> = {
     eyebrow: "PROPERTY PORTFOLIO",
     title: "DEVELOPMENTS",
     description:
-      "Explore Sibyl Real Estate's property portfolio, bringing together distinctive residential developments shaped by design, research and a considered approach to real estate.",
+      "Explore STEMATIC Real Estate's property portfolio, bringing together distinctive residential developments shaped by design, research and a considered approach to real estate.",
     image: images.apartment,
     sections: [
       {
@@ -53,7 +53,7 @@ export const portfolioPages: Record<string, PortfolioPageData> = {
           {
             name: "Living Collection",
             location: "RESIDENTIAL PORTFOLIO",
-            descriptor: "Discover the collection of Sibyl Real Estate homes and developments.",
+            descriptor: "Discover the collection of STEMATIC Real Estate homes and developments.",
             image: images.villa,
             facts: ["Recently launched", "Under construction", "Completed projects"],
             status: "EXPLORE COLLECTION",
@@ -63,7 +63,7 @@ export const portfolioPages: Record<string, PortfolioPageData> = {
       {
         title: "INVESTMENT COLLECTION",
         description:
-          "Explore property opportunities presented through the Sibyl Real Estate development portfolio.",
+          "Explore property opportunities presented through the STEMATIC Real Estate development portfolio.",
         items: [
           {
             name: "Investment Collection",
@@ -195,7 +195,7 @@ export const portfolioPages: Record<string, PortfolioPageData> = {
     eyebrow: "PROPERTY PORTFOLIO",
     title: "INVESTMENT COLLECTION",
     description:
-      "Explore residential property opportunities from Sibyl Real Estate, including recently launched developments, homes under construction and completed projects.",
+      "Explore residential property opportunities from STEMATIC Real Estate, including recently launched developments, homes under construction and completed projects.",
     image: images.apartment,
     sections: [
       {

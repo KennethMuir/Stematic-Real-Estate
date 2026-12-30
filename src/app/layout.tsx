@@ -2,16 +2,26 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  applicationName: "STEMATIC CONSULT",
   title: {
-    default: "Sibyl Real Estate | Property in Kenya",
-    template: "%s | Sibyl Real Estate",
+    default: "STEMATIC CONSULT | Real Estate in Kenya",
+    template: "%s | STEMATIC CONSULT",
   },
   description:
-    "Discover premium property developments, homes for sale, rentals and real estate insights in Kenya with Sibyl Real Estate.",
+    "Discover premium property developments, homes for sale, rentals and real estate investment opportunities across Kenya with STEMATIC CONSULT.",
   openGraph: {
-    title: "Sibyl Real Estate",
-    description: "Real estate. Reimagined.",
+    title: "STEMATIC CONSULT | Real Estate in Kenya",
+    description:
+      "Discover exceptional property, premium developments and real estate investment opportunities across Kenya.",
+    siteName: "STEMATIC CONSULT",
     type: "website",
+    locale: "en_KE",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "STEMATIC CONSULT | Real Estate in Kenya",
+    description:
+      "Discover exceptional property, premium developments and real estate investment opportunities across Kenya.",
   },
 };
 

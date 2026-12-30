@@ -23,10 +23,10 @@ const moreLinks = [
 
 function Brand() {
   return (
-    <Link href="/" className="brand" aria-label="Sibyl Real Estate home">
+    <Link href="/" className="brand" aria-label="STEMATIC Real Estate home">
       <span className="brand-mark" aria-hidden="true" />
       <span className="brand-wordmark">
-        <span className="brand-main">SIBYL</span>
+        <span className="brand-main">STEMATIC</span>
         <span className="brand-sub">CONSULT</span>
       </span>
     </Link>
@@ -103,8 +103,8 @@ export function SiteHeader() {
           <nav className={`main-nav ${mobileOpen ? "mobile-open" : ""}`} aria-label="Main navigation">
             {dropdown("BUY", "buy", buyLinks)}
             {dropdown("RENT", "rent", rentLinks)}
-            <Link className="nav-link" href="/elevatebysibyl" onClick={closeMenus}>ELEVATE BY SIBYL</Link>
-            <Link className="nav-link" href="/sibylindex" onClick={closeMenus}>SIBYL INDEX</Link>
+            <Link className="nav-link" href="/elevate" onClick={closeMenus}>ELEVATE BY STEMATIC</Link>
+            <Link className="nav-link" href="/property-index" onClick={closeMenus}>STEMATIC INDEX</Link>
             <Link className="nav-link" href="/insights" onClick={closeMenus}>INSIGHTS</Link>
             <Link className="nav-link" href="/contactus" onClick={closeMenus}>CONTACT</Link>
             {dropdown("MORE", "more", moreLinks)}
@@ -130,10 +130,10 @@ export function SiteFooter() {
         </div>
 
         <div className="footer-contact">
-          <span className="footer-label">SIBYL REAL ESTATE</span>
+          <span className="footer-label">STEMATIC REAL ESTATE</span>
           <p>ABC PLACE, WAIYAKI WAY<br />P.O. BOX 14090 - 00800<br />NAIROBI, KENYA</p>
           <a href="tel:+254742815261">+254 742 815261</a>
-          <a href="mailto:hello@sibylrealestate.com">HELLO@SIBYL REAL ESTATE.COM</a>
+          <a href="mailto:hello@stematicrealestate.com">HELLO@STEMATICREALESTATE.COM</a>
         </div>
 
         <div className="footer-links">
@@ -147,21 +147,20 @@ export function SiteFooter() {
 
         <div className="footer-links">
           <span className="footer-label">EXPLORE</span>
-          <Link href="/">Sibyl home</Link>
+          <Link href="/">STEMATIC home</Link>
           <Link href="/developments">Property for sale</Link>
           <Link href="/rentresidential">Property to let</Link>
           <Link href="/living-collection">Living Collection</Link>
           <Link href="/investment-collection">Investment Collection</Link>
-          <Link href="/sibylindex">Sibyl Index</Link>
+          <Link href="/property-index">STEMATIC Index</Link>
         </div>
       </div>
 
       <div className="footer-bottom">
-        <span>© 2026 SIBYL REAL ESTATE. ALL RIGHTS RESERVED.</span>
+        <span>© 2026 STEMATIC REAL ESTATE. ALL RIGHTS RESERVED.</span>
         <div className="footer-social">
           <a href="https://www.instagram.com/hassconsult/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a>
-          <a href="https://www.linkedin.com/in/sibyl-joy-ongiri-057b62240/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>
-        </div>
+</div>
         <span>NAIROBI, KENYA</span>
         <a
           className="footer-created-by"

@@ -174,7 +174,7 @@ export function DevelopmentDetail({ slug }: { slug: string }) {
         <section className="development-enquiry">
           <span className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
           <h2>MAKE {development.name}<br />YOUR NEXT ADDRESS.</h2>
-          <p>Contact Sibyl Real Estate to enquire about this development.</p>
+          <p>Contact STEMATIC Real Estate to enquire about this development.</p>
           <Link href="/contactus" className="hero-button">
             GET IN TOUCH <span aria-hidden="true">↗</span>
           </Link>

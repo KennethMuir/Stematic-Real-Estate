@@ -75,7 +75,7 @@ export function PortfolioPage({ slug }: { slug: string }) {
           {page.sections.map((section) => (
             <section className="portfolio-section" key={section.title}>
               <div className="portfolio-section-heading">
-                <span className="eyebrow">SIBYL REAL ESTATE</span>
+                <span className="eyebrow">STEMATIC REAL ESTATE</span>
                 <h2>{section.title}</h2>
                 {section.description && <p>{section.description}</p>}
               </div>
@@ -89,7 +89,7 @@ export function PortfolioPage({ slug }: { slug: string }) {
         </div>
 
         <section className="portfolio-contact">
-          <span className="eyebrow">SIBYL REAL ESTATE</span>
+          <span className="eyebrow">STEMATIC REAL ESTATE</span>
           <h2>FIND THE RIGHT PROPERTY.</h2>
           <p>Speak to our team about the properties in our portfolio.</p>
           <Link href="/contactus" className="hero-button">

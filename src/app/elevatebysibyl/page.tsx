@@ -120,12 +120,12 @@ const developments = [
 ];
 
 export const metadata = {
-  title: "Elevate by Sibyl | Experiences Beyond Home",
+  title: "Elevate by STEMATIC | Experiences Beyond Home",
   description:
-    "Discover Elevate by Sibyl: fitness, wellness, dining, entertainment and community experiences designed to enrich residential living.",
+    "Discover Elevate by STEMATIC: fitness, wellness, dining, entertainment and community experiences designed to enrich residential living.",
 };
 
-export default function ElevateBySibylPage() {
+export default function ElevateBySTEMATICPage() {
   return (
     <>
       <SiteHeader />
@@ -133,7 +133,7 @@ export default function ElevateBySibylPage() {
         <section className="elevate-hero">
           <div className="elevate-hero-shade" />
           <div className="elevate-hero-content">
-            <span className="eyebrow">SIBYL REAL ESTATE PRESENTS</span>
+            <span className="eyebrow">STEMATIC REAL ESTATE PRESENTS</span>
             <p className="elevate-overline">A MORE MEANINGFUL WAY TO LIVE</p>
             <h1>ELEVATE<br /><em>YOUR EVERYDAY.</em></h1>
             <p>
@@ -150,12 +150,12 @@ export default function ElevateBySibylPage() {
 
         <section className="elevate-intro section-pad">
           <div className="elevate-intro-heading">
-            <span className="eyebrow">THE SIBYL EXPERIENCE</span>
+            <span className="eyebrow">THE STEMATIC EXPERIENCE</span>
             <h2>HOME IS JUST<br />THE <em>BEGINNING.</em></h2>
           </div>
           <div className="elevate-intro-copy">
             <p>
-              Elevate by Sibyl is an approach to residential living that looks
+              Elevate by STEMATIC is an approach to residential living that looks
               beyond architecture and amenities to consider the experiences
               that make a place feel like home.
             </p>
@@ -216,7 +216,7 @@ export default function ElevateBySibylPage() {
               moments to happen naturally.
             </p>
             <Link href="/contactus" className="text-link">
-              CONNECT WITH SIBYL <span aria-hidden="true">↗</span>
+              CONNECT WITH STEMATIC <span aria-hidden="true">↗</span>
             </Link>
           </div>
         </section>
@@ -226,7 +226,7 @@ export default function ElevateBySibylPage() {
             <span className="eyebrow">A LIFESTYLE THAT TRAVELS</span>
             <h2>DEVELOPMENTS<br /><em>WELCOMING ELEVATE.</em></h2>
             <p>
-              Explore developments in the Sibyl portfolio and discover places
+              Explore developments in the STEMATIC portfolio and discover places
               designed around more considered ways of living.
             </p>
           </div>

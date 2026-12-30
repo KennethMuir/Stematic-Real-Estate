@@ -452,7 +452,7 @@ export const developments: Record<string, Development> = {
     bedrooms: "1 and 2 bedroom residences",
     payment: "Payment over 29 months",
     overview:
-      "Rising 27 floors on General Mathenge Drive in Spring Valley, Elysian offers fully furnished one- and two-bedroom residences with concierge services. The turnkey investment concept incorporates integrated letting and management for both long- and short-stay rentals, supported by Sibyl Real Estate's Elevate resident experience platform.",
+      "Rising 27 floors on General Mathenge Drive in Spring Valley, Elysian offers fully furnished one- and two-bedroom residences with concierge services. The turnkey investment concept incorporates integrated letting and management for both long- and short-stay rentals, supported by STEMATIC Real Estate's Elevate resident experience platform.",
     highlights: [
       "27-floor residential development",
       "General Mathenge Drive, Spring Valley",
@@ -587,7 +587,7 @@ export const developments: Record<string, Development> = {
     ],
     lifestyleTitle: "MORE THAN A HOME",
     lifestyleDescription:
-      "Enrogue is designed for modern city living, with resident amenities and shared spaces intended to support fitness, wellness, entertainment and community experiences through Elevate by Sibyl.",
+      "Enrogue is designed for modern city living, with resident amenities and shared spaces intended to support fitness, wellness, entertainment and community experiences through Elevate by STEMATIC.",
     amenities: [
       "Rooftop swimming pool",
       "Resident amenities",
